@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{@apply font-sans text-slate-800 bg-white antialiased}
+:focus-visible{outline:3px solid #C59B27;outline-offset:2px}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold transition focus-visible:outline-gold}
+.btn-gold{@apply btn bg-gold text-navy-900 hover:bg-amber-400}.btn-navy{@apply btn bg-navy text-white hover:bg-navy-900}.btn-line{@apply btn border border-white/40 text-white hover:bg-white/10}
+.prose-x h2{@apply text-2xl font-bold text-navy mt-8 mb-3}.prose-x h3{@apply text-xl font-bold text-navy mt-6 mb-2}.prose-x p{@apply mb-4 leading-8}.prose-x ul{@apply list-disc pl-6 mb-4}.prose-x ol{@apply list-decimal pl-6 mb-4}.prose-x a{@apply text-navy underline}.prose-x img{@apply rounded-lg my-6}.prose-x blockquote{@apply border-l-4 border-gold pl-4 italic my-4}
+.skip{@apply absolute -top-20 left-2 bg-gold text-navy-900 px-4 py-2 z-[100] focus:top-2}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

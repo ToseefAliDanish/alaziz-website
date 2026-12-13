@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';import {Seo} from './seo.jsx';
+export default function NotFound(){return <><Seo title="Page not found | Al Aziz Technologies" desc="The page you requested could not be found." path="/404" noindex/><section className="py-28 px-5 text-center"><h1 className="text-5xl font-bold text-navy">404</h1><p className="mt-4 text-slate-600">Sorry, we couldn’t find that page.</p><Link to="/" className="btn-navy mt-8">Back to home</Link></section></>}

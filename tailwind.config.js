@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{navy:{DEFAULT:'#002855',900:'#06172c'},gold:{DEFAULT:'#C59B27',dark:'#9a7612'}},fontFamily:{sans:['"Space Grotesk"','system-ui','sans-serif']}}}};
